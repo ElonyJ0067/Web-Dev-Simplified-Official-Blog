@@ -168,3 +168,5 @@ export async function generateOpenGraphImage({
 
   return new Response(webp, { headers: { "Content-Type": "image/webp" } })
 }
+
+// Code optimized
