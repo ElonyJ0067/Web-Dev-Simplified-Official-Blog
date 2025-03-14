@@ -58,3 +58,5 @@ export default function BlogList({ allPosts }) {
     </>
   )
 }
+
+// Code optimized
