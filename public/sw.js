@@ -12,3 +12,5 @@ self.addEventListener("activate", function (e) {
       clients.forEach(client => client.navigate(client.url))
     })
 })
+
+// Code optimized
