@@ -21,3 +21,5 @@ export default function TagBar({ tags, onTagSelect, marginTop }) {
     </div>
   )
 }
+
+// Code optimized
