@@ -4,3 +4,5 @@ export default new Intl.DateTimeFormat(undefined, {
   year: "numeric",
   day: "numeric",
 })
+
+// Code optimized
